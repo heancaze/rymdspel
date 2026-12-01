@@ -9,6 +9,12 @@ export interface LocalizedRecord {
   i18nKey: string;
 }
 
+export interface GameDefaults {
+  startingCredits: number;
+  startingShipId: string;
+  startingLocationId: string;
+}
+
 export interface Item extends LocalizedRecord {
   kind: ItemKind;
   basePriceCr: number;

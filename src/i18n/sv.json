@@ -2,6 +2,28 @@
   "app": {
     "title": "Rymdspel"
   },
+  "savePage": {
+    "title": "Sparningstest",
+    "description": "Prova att spara, exportera, importera eller nollställa spelet.",
+    "save": "Spara",
+    "export": "Exportera",
+    "import": "Importera",
+    "reset": "Nollställ",
+    "initialized": "Ett nytt spel har sparats automatiskt.",
+    "loaded": "Sparat spel har laddats.",
+    "saved": "Spelet har sparats.",
+    "exported": "Sparfilen har exporterats.",
+    "imported": "Sparfilen har importerats.",
+    "resetComplete": "Spelet har nollställts.",
+    "errors": {
+      "invalid_json": "Filen innehåller inte giltig JSON.",
+      "invalid_save": "Sparfilen är trasig eller innehåller ogiltiga speldata.",
+      "unsupported_version": "Sparfilens version stöds inte.",
+      "storage_unavailable": "Lokal lagring kunde inte nås.",
+      "operationFailed": "Åtgärden misslyckades.",
+      "fileReadFailed": "Filen kunde inte läsas."
+    }
+  },
   "items": {
     "ore_ferrite": {
       "name": "Ferrit",

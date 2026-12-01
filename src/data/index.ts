@@ -1,4 +1,5 @@
 import itemsData from "./items.json";
+import gameData from "./game.json";
 import locationsData from "./locations.json";
 import missionsData from "./missions.json";
 import modulesData from "./modules.json";
@@ -7,6 +8,7 @@ import routesData from "./routes.json";
 import shipsData from "./ships.json";
 import skillsData from "./skills.json";
 import type {
+  GameDefaults,
   Item,
   Location,
   MissionRules,
@@ -23,6 +25,7 @@ import type {
   Tactic
 } from "./types";
 import {
+  isGameDefaults,
   isItem,
   isLocation,
   isMissionRules,
@@ -41,6 +44,11 @@ import {
   parseRecord
 } from "./validation";
 
+export const gameDefaults: GameDefaults = parseRecord(
+  gameData,
+  isGameDefaults,
+  "game.json"
+);
 export const items: Item[] = parseArray(
   itemsData.items,
   isItem,

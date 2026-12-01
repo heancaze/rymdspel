@@ -1,4 +1,5 @@
 import type {
+  GameDefaults,
   Item,
   ItemKind,
   Location,
@@ -35,6 +36,14 @@ const isStringArray = (value: unknown): value is string[] =>
   Array.isArray(value) && value.every(isString);
 const isNumberRecord = (value: unknown): value is Record<string, number> =>
   isRecord(value) && Object.values(value).every(isNumber);
+
+export const isGameDefaults: Validator<GameDefaults> = (
+  value
+): value is GameDefaults =>
+  isRecord(value) &&
+  isNumber(value.startingCredits) &&
+  isString(value.startingShipId) &&
+  isString(value.startingLocationId);
 
 const itemKinds: readonly string[] = ["ore", "component"];
 const locationKinds: readonly string[] = [
