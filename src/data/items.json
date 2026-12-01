@@ -1,0 +1,68 @@
+{
+  "refiningRules": {
+    "baseYieldPerOre": 0.7,
+    "maximumYieldPerOre": 0.9
+  },
+  "items": [
+    {
+      "id": "ore_ferrite",
+      "i18nKey": "items.ore_ferrite",
+      "kind": "ore",
+      "basePriceCr": 10,
+      "volumeM3": 1
+    },
+    {
+      "id": "ore_silicate",
+      "i18nKey": "items.ore_silicate",
+      "kind": "ore",
+      "basePriceCr": 18,
+      "volumeM3": 1
+    },
+    {
+      "id": "ore_cuprite",
+      "i18nKey": "items.ore_cuprite",
+      "kind": "ore",
+      "basePriceCr": 30,
+      "volumeM3": 1
+    },
+    {
+      "id": "ore_zyrium",
+      "i18nKey": "items.ore_zyrium",
+      "kind": "ore",
+      "basePriceCr": 80,
+      "volumeM3": 1
+    },
+    {
+      "id": "component_steel_plate",
+      "i18nKey": "items.component_steel_plate",
+      "kind": "component",
+      "basePriceCr": 18,
+      "volumeM3": 0.5,
+      "refinedFromId": "ore_ferrite"
+    },
+    {
+      "id": "component_silicon_chip",
+      "i18nKey": "items.component_silicon_chip",
+      "kind": "component",
+      "basePriceCr": 32,
+      "volumeM3": 0.5,
+      "refinedFromId": "ore_silicate"
+    },
+    {
+      "id": "component_copper_coil",
+      "i18nKey": "items.component_copper_coil",
+      "kind": "component",
+      "basePriceCr": 54,
+      "volumeM3": 0.5,
+      "refinedFromId": "ore_cuprite"
+    },
+    {
+      "id": "component_zyrium_core",
+      "i18nKey": "items.component_zyrium_core",
+      "kind": "component",
+      "basePriceCr": 144,
+      "volumeM3": 0.5,
+      "refinedFromId": "ore_zyrium"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "rules": {
+    "maxLevel": 5,
+    "trainingBaseMinutes": 10,
+    "trainingTimeMultiplier": 3
+  },
+  "tactics": [
+    {
+      "id": "aggressive",
+      "i18nKey": "tactics.aggressive",
+      "ownDamageMultiplier": 1.2,
+      "incomingDamageMultiplier": 1.1
+    },
+    {
+      "id": "defensive",
+      "i18nKey": "tactics.defensive",
+      "ownDamageMultiplier": 0.85,
+      "incomingDamageMultiplier": 0.8
+    },
+    {
+      "id": "retreat",
+      "i18nKey": "tactics.retreat",
+      "baseEscapeChance": 0.5,
+      "cargoLossFraction": 0.5
+    }
+  ],
+  "skills": [
+    {
+      "id": "mining",
+      "i18nKey": "skills.mining",
+      "maxLevel": 5,
+      "effects": [{ "type": "ore_yield_bonus", "valuePerLevel": 0.05 }]
+    },
+    {
+      "id": "refining",
+      "i18nKey": "skills.refining",
+      "maxLevel": 5,
+      "effects": [{ "type": "refining_yield_bonus", "valuePerLevel": 0.04 }]
+    },
+    {
+      "id": "manufacturing",
+      "i18nKey": "skills.manufacturing",
+      "maxLevel": 5,
+      "effects": [{ "type": "manufacturing_time_reduction", "valuePerLevel": 0.05 }]
+    },
+    {
+      "id": "trading",
+      "i18nKey": "skills.trading",
+      "maxLevel": 5,
+      "effects": [{ "type": "market_spread_reduction", "valuePerLevel": 0.01 }]
+    },
+    {
+      "id": "negotiation",
+      "i18nKey": "skills.negotiation",
+      "maxLevel": 5,
+      "effects": [{ "type": "mission_reward_bonus", "valuePerLevel": 0.05 }]
+    },
+    {
+      "id": "combat",
+      "i18nKey": "skills.combat",
+      "maxLevel": 5,
+      "effects": [{ "type": "weapon_damage_bonus", "valuePerLevel": 0.05 }]
+    },
+    {
+      "id": "tactics",
+      "i18nKey": "skills.tactics",
+      "maxLevel": 5,
+      "effects": [
+        { "type": "hit_chance_bonus", "valuePerLevel": 0.02 },
+        { "type": "unlock_tactic", "level": 1, "tacticId": "aggressive" },
+        { "type": "unlock_tactic", "level": 1, "tacticId": "defensive" },
+        { "type": "unlock_tactic", "level": 2, "tacticId": "retreat" }
+      ]
+    },
+    {
+      "id": "defense",
+      "i18nKey": "skills.defense",
+      "maxLevel": 5,
+      "effects": [{ "type": "shield_and_hull_bonus", "valuePerLevel": 0.05 }]
+    },
+    {
+      "id": "navigation",
+      "i18nKey": "skills.navigation",
+      "maxLevel": 5,
+      "effects": [{ "type": "speed_bonus", "valuePerLevel": 0.03 }]
+    },
+    {
+      "id": "ship_technology",
+      "i18nKey": "skills.ship_technology",
+      "maxLevel": 5,
+      "effects": [{ "type": "energy_and_area_bonus", "valuePerLevel": 0.03 }]
+    },
+    {
+      "id": "corvette_pilot",
+      "i18nKey": "skills.corvette_pilot",
+      "maxLevel": 5,
+      "effects": [{ "type": "unlock_ship", "level": 1, "shipId": "ship_corvette" }]
+    },
+    {
+      "id": "transport_pilot",
+      "i18nKey": "skills.transport_pilot",
+      "maxLevel": 5,
+      "effects": [{ "type": "unlock_ship", "level": 1, "shipId": "ship_transport" }]
+    }
+  ]
+}

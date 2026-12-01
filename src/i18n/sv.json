@@ -1,5 +1,311 @@
 {
   "app": {
     "title": "Rymdspel"
+  },
+  "items": {
+    "ore_ferrite": {
+      "name": "Ferrit",
+      "description": "Malm som kan raffineras till stålplåt."
+    },
+    "ore_silicate": {
+      "name": "Silikat",
+      "description": "Malm som kan raffineras till kiselchip."
+    },
+    "ore_cuprite": {
+      "name": "Kuprit",
+      "description": "Malm som kan raffineras till kopparspole."
+    },
+    "ore_zyrium": {
+      "name": "Zyrium",
+      "description": "Malm som kan raffineras till zyriumkärna."
+    },
+    "component_steel_plate": {
+      "name": "Stålplåt",
+      "description": "Komponent raffinerad från ferrit."
+    },
+    "component_silicon_chip": {
+      "name": "Kiselchip",
+      "description": "Komponent raffinerad från silikat."
+    },
+    "component_copper_coil": {
+      "name": "Kopparspole",
+      "description": "Komponent raffinerad från kuprit."
+    },
+    "component_zyrium_core": {
+      "name": "Zyriumkärna",
+      "description": "Komponent raffinerad från zyrium."
+    }
+  },
+  "ships": {
+    "ship_prospector": {
+      "name": "Prospektor",
+      "description": "Startskepp med miningslaser och pulslaser."
+    },
+    "ship_corvette": {
+      "name": "Korvett",
+      "description": "Skepp som kräver färdigheten Korvettpilot."
+    },
+    "ship_transport": {
+      "name": "Transportör",
+      "description": "Skepp med stort lastrum som kräver Transportpilot."
+    }
+  },
+  "modules": {
+    "module_pulse_laser": {
+      "name": "Pulslaser",
+      "description": "Vapenmodul för pulslasereld."
+    },
+    "module_missile_launcher": {
+      "name": "Missilstart",
+      "description": "Missilvapen som delvis kringgår sköldar."
+    },
+    "module_railgun": {
+      "name": "Railgun",
+      "description": "Vapenmodul för railguneld."
+    },
+    "module_plasma_cannon": {
+      "name": "Plasmakanon",
+      "description": "Kraftfull vapenmodul för plasmaskador."
+    },
+    "module_shield_booster": {
+      "name": "Sköldförstärkare",
+      "description": "Ökar skeppets sköld."
+    },
+    "module_armor_plate": {
+      "name": "Pansarplatta",
+      "description": "Ökar skeppets skrovstyrka."
+    },
+    "module_repair_unit": {
+      "name": "Reparationsenhet",
+      "description": "Återställer sköld under strid."
+    },
+    "module_ablative_armor": {
+      "name": "Ablativt pansar",
+      "description": "Stärker skrovet och minskar inkommande skada."
+    },
+    "module_cargo_expander": {
+      "name": "Lastexpander",
+      "description": "Ökar skeppets lastutrymme."
+    },
+    "module_motor_booster": {
+      "name": "Motorbooster",
+      "description": "Ökar skeppets fart."
+    },
+    "module_reactor_booster": {
+      "name": "Reaktorbooster",
+      "description": "Ökar skeppets energi."
+    },
+    "module_scanner": {
+      "name": "Skanner",
+      "description": "Minskar bakhållsrisken och visar zonrisk."
+    },
+    "module_mining_laser_1": {
+      "name": "Miningslaser I",
+      "description": "Verktygsmodul för malmbrytning."
+    },
+    "module_mining_laser_2": {
+      "name": "Miningslaser II",
+      "description": "Effektiv verktygsmodul för malmbrytning."
+    },
+    "module_yield_module": {
+      "name": "Yieldmodul",
+      "description": "Ökar utbytet vid malmbrytning."
+    }
+  },
+  "skills": {
+    "mining": {
+      "name": "Mining",
+      "description": "Ökar malmutbytet per nivå."
+    },
+    "refining": {
+      "name": "Raffinering",
+      "description": "Ökar raffineringsutbytet per nivå."
+    },
+    "manufacturing": {
+      "name": "Tillverkning",
+      "description": "Minskar tillverkningstiden per nivå."
+    },
+    "trading": {
+      "name": "Handel",
+      "description": "Minskar marknadens spread per nivå."
+    },
+    "negotiation": {
+      "name": "Förhandling",
+      "description": "Ökar uppdragsbelöningen per nivå."
+    },
+    "combat": {
+      "name": "Strid",
+      "description": "Ökar vapenskadan per nivå och låser upp vapen."
+    },
+    "tactics": {
+      "name": "Taktik",
+      "description": "Ökar träffchansen och låser upp stridstaktik."
+    },
+    "defense": {
+      "name": "Försvar",
+      "description": "Ökar sköld och skrov samt låser upp försvarsmoduler."
+    },
+    "navigation": {
+      "name": "Navigation",
+      "description": "Ökar farten och låser upp systemmoduler."
+    },
+    "ship_technology": {
+      "name": "Skeppsteknik",
+      "description": "Ökar skeppets energi och yta."
+    },
+    "corvette_pilot": {
+      "name": "Korvettpilot",
+      "description": "Låser upp skeppet Korvett."
+    },
+    "transport_pilot": {
+      "name": "Transportpilot",
+      "description": "Låser upp skeppet Transportör."
+    }
+  },
+  "tactics": {
+    "aggressive": {
+      "name": "Aggressiv",
+      "description": "Ökar egen skada och ökar inkommande skada."
+    },
+    "defensive": {
+      "name": "Defensiv",
+      "description": "Minskar egen skada och minskar inkommande skada."
+    },
+    "retreat": {
+      "name": "Reträtt",
+      "description": "Försök fly från striden när skrovet når vald nivå."
+    }
+  },
+  "locations": {
+    "helios": {
+      "name": "Helios Station",
+      "description": "Hemstation med full marknad och tjänster."
+    },
+    "vega": {
+      "name": "Vega Hub",
+      "description": "Station med full marknad och tjänster."
+    },
+    "aurelia": {
+      "name": "Aurelia",
+      "description": "Planet med marknad för malm och komponenter."
+    },
+    "brisa": {
+      "name": "Brisa",
+      "description": "Planet med marknad för malm och komponenter."
+    },
+    "corvus": {
+      "name": "Corvus",
+      "description": "Planet med marknad för malm och komponenter."
+    },
+    "alfa": {
+      "name": "Alfabältet",
+      "description": "Asteroidbälte med ferrit och silikat."
+    },
+    "beta": {
+      "name": "Betabältet",
+      "description": "Asteroidbälte med ferrit, silikat och lite kuprit."
+    },
+    "gamma": {
+      "name": "Gammabältet",
+      "description": "Asteroidbälte med silikat och kuprit."
+    },
+    "roda": {
+      "name": "Röda Klyftan",
+      "description": "Farlig zon med rikligt med kuprit och pirater."
+    },
+    "skugg": {
+      "name": "Skuggfältet",
+      "description": "Farlig zon med zyrium, kuprit och pirater."
+    }
+  },
+  "routes": {
+    "helios_alfa": {
+      "name": "Helios Station–Alfabältet",
+      "description": "Rutt mellan Helios Station och Alfabältet."
+    },
+    "helios_aurelia": {
+      "name": "Helios Station–Aurelia",
+      "description": "Rutt mellan Helios Station och Aurelia."
+    },
+    "helios_roda": {
+      "name": "Helios Station–Röda Klyftan",
+      "description": "Rutt mellan Helios Station och Röda Klyftan."
+    },
+    "alfa_beta": {
+      "name": "Alfabältet–Betabältet",
+      "description": "Rutt mellan Alfabältet och Betabältet."
+    },
+    "aurelia_beta": {
+      "name": "Aurelia–Betabältet",
+      "description": "Rutt mellan Aurelia och Betabältet."
+    },
+    "beta_vega": {
+      "name": "Betabältet–Vega Hub",
+      "description": "Rutt mellan Betabältet och Vega Hub."
+    },
+    "roda_vega": {
+      "name": "Röda Klyftan–Vega Hub",
+      "description": "Rutt mellan Röda Klyftan och Vega Hub."
+    },
+    "vega_brisa": {
+      "name": "Vega Hub–Brisa",
+      "description": "Rutt mellan Vega Hub och Brisa."
+    },
+    "brisa_gamma": {
+      "name": "Brisa–Gammabältet",
+      "description": "Rutt mellan Brisa och Gammabältet."
+    },
+    "vega_corvus": {
+      "name": "Vega Hub–Corvus",
+      "description": "Rutt mellan Vega Hub och Corvus."
+    },
+    "beta_skugg": {
+      "name": "Betabältet–Skuggfältet",
+      "description": "Rutt mellan Betabältet och Skuggfältet."
+    },
+    "skugg_corvus": {
+      "name": "Skuggfältet–Corvus",
+      "description": "Rutt mellan Skuggfältet och Corvus."
+    },
+    "gamma_corvus": {
+      "name": "Gammabältet–Corvus",
+      "description": "Rutt mellan Gammabältet och Corvus."
+    },
+    "helios_vega_safe": {
+      "name": "Säker rutt mellan Helios Station och Vega Hub",
+      "description": "Säker rutt via Alfabältet och Betabältet."
+    },
+    "helios_vega_shortcut": {
+      "name": "Genväg mellan Helios Station och Vega Hub",
+      "description": "Snabbare genväg via den farliga Röda Klyftan."
+    }
+  },
+  "missions": {
+    "mission_delivery": {
+      "name": "Leverans",
+      "description": "Leverera komponenter till en plats inom tidsgränsen."
+    },
+    "mission_mining": {
+      "name": "Brytning",
+      "description": "Bryt malm och lämna in den på en plats."
+    },
+    "mission_hunt": {
+      "name": "Jakt",
+      "description": "Besegra pirater i en farlig zon."
+    }
+  },
+  "pirates": {
+    "pirate_light": {
+      "name": "Lätt pirat",
+      "description": "Lätt piratmotstånd."
+    },
+    "pirate_medium": {
+      "name": "Medel pirat",
+      "description": "Medelstarkt piratmotstånd."
+    },
+    "pirate_heavy": {
+      "name": "Tung pirat",
+      "description": "Tungt piratmotstånd."
+    }
   }
 }

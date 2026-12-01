@@ -1,0 +1,29 @@
+[
+  {
+    "id": "pirate_light",
+    "i18nKey": "pirates.pirate_light",
+    "class": "light",
+    "hull": 80,
+    "shield": 40,
+    "damagePerTick": 8,
+    "bountyCr": 150
+  },
+  {
+    "id": "pirate_medium",
+    "i18nKey": "pirates.pirate_medium",
+    "class": "medium",
+    "hull": 150,
+    "shield": 100,
+    "damagePerTick": 14,
+    "bountyCr": 400
+  },
+  {
+    "id": "pirate_heavy",
+    "i18nKey": "pirates.pirate_heavy",
+    "class": "heavy",
+    "hull": 300,
+    "shield": 200,
+    "damagePerTick": 24,
+    "bountyCr": 900
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "rules": {
+    "volumeM3": 0.5,
+    "manufacturingTimeRangeMinutes": {
+      "minimum": 2,
+      "maximum": 15
+    },
+    "marketValueMultiplier": 1.3
+  },
+  "modules": [
+    {
+      "id": "module_pulse_laser",
+      "i18nKey": "modules.module_pulse_laser",
+      "slot": "weapon",
+      "energy": 8,
+      "area": 5,
+      "effects": { "damagePerTick": 12 },
+      "recipe": {
+        "component_steel_plate": 8,
+        "component_silicon_chip": 4
+      },
+      "skillRequirement": { "skillId": "combat", "level": 1 }
+    },
+    {
+      "id": "module_missile_launcher",
+      "i18nKey": "modules.module_missile_launcher",
+      "slot": "weapon",
+      "energy": 10,
+      "area": 7,
+      "effects": { "damagePerTick": 18, "shieldBypassFraction": 0.5 },
+      "recipe": {
+        "component_steel_plate": 6,
+        "component_silicon_chip": 6,
+        "component_copper_coil": 2
+      },
+      "skillRequirement": { "skillId": "combat", "level": 2 }
+    },
+    {
+      "id": "module_railgun",
+      "i18nKey": "modules.module_railgun",
+      "slot": "weapon",
+      "energy": 15,
+      "area": 8,
+      "effects": { "damagePerTick": 25 },
+      "recipe": {
+        "component_steel_plate": 6,
+        "component_silicon_chip": 8,
+        "component_copper_coil": 4
+      },
+      "skillRequirement": { "skillId": "combat", "level": 3 }
+    },
+    {
+      "id": "module_plasma_cannon",
+      "i18nKey": "modules.module_plasma_cannon",
+      "slot": "weapon",
+      "energy": 22,
+      "area": 10,
+      "effects": { "damagePerTick": 40 },
+      "recipe": {
+        "component_silicon_chip": 10,
+        "component_copper_coil": 8,
+        "component_zyrium_core": 3
+      },
+      "skillRequirement": { "skillId": "combat", "level": 5 }
+    },
+    {
+      "id": "module_shield_booster",
+      "i18nKey": "modules.module_shield_booster",
+      "slot": "defense",
+      "energy": 6,
+      "area": 4,
+      "effects": { "shieldBonus": 60 },
+      "recipe": {
+        "component_steel_plate": 5,
+        "component_silicon_chip": 6
+      },
+      "skillRequirement": { "skillId": "defense", "level": 1 }
+    },
+    {
+      "id": "module_armor_plate",
+      "i18nKey": "modules.module_armor_plate",
+      "slot": "defense",
+      "energy": 2,
+      "area": 6,
+      "effects": { "hullBonus": 80 },
+      "recipe": {
+        "component_steel_plate": 12,
+        "component_silicon_chip": 2
+      },
+      "skillRequirement": { "skillId": "defense", "level": 1 }
+    },
+    {
+      "id": "module_repair_unit",
+      "i18nKey": "modules.module_repair_unit",
+      "slot": "defense",
+      "energy": 8,
+      "area": 5,
+      "effects": { "shieldRepairPerTick": 6 },
+      "recipe": {
+        "component_steel_plate": 4,
+        "component_silicon_chip": 6,
+        "component_copper_coil": 3
+      },
+      "skillRequirement": { "skillId": "defense", "level": 3 }
+    },
+    {
+      "id": "module_ablative_armor",
+      "i18nKey": "modules.module_ablative_armor",
+      "slot": "defense",
+      "energy": 3,
+      "area": 7,
+      "effects": { "hullBonus": 50, "incomingDamageReduction": 0.1 },
+      "recipe": {
+        "component_steel_plate": 10,
+        "component_copper_coil": 4
+      },
+      "skillRequirement": { "skillId": "defense", "level": 4 }
+    },
+    {
+      "id": "module_cargo_expander",
+      "i18nKey": "modules.module_cargo_expander",
+      "slot": "system",
+      "energy": 2,
+      "area": 6,
+      "effects": { "cargoCapacityBonusFraction": 0.5 },
+      "recipe": {
+        "component_steel_plate": 10,
+        "component_silicon_chip": 2
+      },
+      "skillRequirement": { "skillId": "navigation", "level": 1 }
+    },
+    {
+      "id": "module_motor_booster",
+      "i18nKey": "modules.module_motor_booster",
+      "slot": "system",
+      "energy": 6,
+      "area": 4,
+      "effects": { "speedBonusFraction": 0.2 },
+      "recipe": {
+        "component_steel_plate": 6,
+        "component_silicon_chip": 4,
+        "component_copper_coil": 2
+      },
+      "skillRequirement": { "skillId": "navigation", "level": 2 }
+    },
+    {
+      "id": "module_reactor_booster",
+      "i18nKey": "modules.module_reactor_booster",
+      "slot": "system",
+      "energy": 0,
+      "area": 4,
+      "effects": { "energyBonus": 15 },
+      "recipe": {
+        "component_silicon_chip": 8,
+        "component_copper_coil": 4
+      },
+      "skillRequirement": { "skillId": "ship_technology", "level": 2 }
+    },
+    {
+      "id": "module_scanner",
+      "i18nKey": "modules.module_scanner",
+      "slot": "system",
+      "energy": 5,
+      "area": 3,
+      "effects": { "ambushChanceReduction": 0.3 },
+      "recipe": {
+        "component_silicon_chip": 4,
+        "component_copper_coil": 4
+      },
+      "skillRequirement": { "skillId": "navigation", "level": 3 }
+    },
+    {
+      "id": "module_mining_laser_1",
+      "i18nKey": "modules.module_mining_laser_1",
+      "slot": "tool",
+      "energy": 5,
+      "area": 4,
+      "effects": { "orePerMinute": 4 },
+      "recipe": {
+        "component_steel_plate": 6,
+        "component_silicon_chip": 2
+      },
+      "skillRequirement": { "skillId": "mining", "level": 1 }
+    },
+    {
+      "id": "module_mining_laser_2",
+      "i18nKey": "modules.module_mining_laser_2",
+      "slot": "tool",
+      "energy": 9,
+      "area": 5,
+      "effects": { "orePerMinute": 8 },
+      "recipe": {
+        "component_steel_plate": 6,
+        "component_silicon_chip": 6,
+        "component_copper_coil": 4
+      },
+      "skillRequirement": { "skillId": "mining", "level": 3 }
+    },
+    {
+      "id": "module_yield_module",
+      "i18nKey": "modules.module_yield_module",
+      "slot": "tool",
+      "energy": 4,
+      "area": 4,
+      "effects": { "oreYieldBonusFraction": 0.15 },
+      "recipe": {
+        "component_silicon_chip": 4,
+        "component_copper_coil": 4,
+        "component_zyrium_core": 1
+      },
+      "skillRequirement": { "skillId": "mining", "level": 4 }
+    }
+  ]
+}

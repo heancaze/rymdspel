@@ -1,0 +1,115 @@
+{
+  "routes": [
+    {
+      "id": "helios_alfa",
+      "i18nKey": "routes.helios_alfa",
+      "fromLocationId": "helios",
+      "toLocationId": "alfa",
+      "travelMinutes": 3
+    },
+    {
+      "id": "helios_aurelia",
+      "i18nKey": "routes.helios_aurelia",
+      "fromLocationId": "helios",
+      "toLocationId": "aurelia",
+      "travelMinutes": 4
+    },
+    {
+      "id": "helios_roda",
+      "i18nKey": "routes.helios_roda",
+      "fromLocationId": "helios",
+      "toLocationId": "roda",
+      "travelMinutes": 4
+    },
+    {
+      "id": "alfa_beta",
+      "i18nKey": "routes.alfa_beta",
+      "fromLocationId": "alfa",
+      "toLocationId": "beta",
+      "travelMinutes": 4
+    },
+    {
+      "id": "aurelia_beta",
+      "i18nKey": "routes.aurelia_beta",
+      "fromLocationId": "aurelia",
+      "toLocationId": "beta",
+      "travelMinutes": 5
+    },
+    {
+      "id": "beta_vega",
+      "i18nKey": "routes.beta_vega",
+      "fromLocationId": "beta",
+      "toLocationId": "vega",
+      "travelMinutes": 5
+    },
+    {
+      "id": "roda_vega",
+      "i18nKey": "routes.roda_vega",
+      "fromLocationId": "roda",
+      "toLocationId": "vega",
+      "travelMinutes": 4
+    },
+    {
+      "id": "vega_brisa",
+      "i18nKey": "routes.vega_brisa",
+      "fromLocationId": "vega",
+      "toLocationId": "brisa",
+      "travelMinutes": 5
+    },
+    {
+      "id": "brisa_gamma",
+      "i18nKey": "routes.brisa_gamma",
+      "fromLocationId": "brisa",
+      "toLocationId": "gamma",
+      "travelMinutes": 4
+    },
+    {
+      "id": "vega_corvus",
+      "i18nKey": "routes.vega_corvus",
+      "fromLocationId": "vega",
+      "toLocationId": "corvus",
+      "travelMinutes": 9
+    },
+    {
+      "id": "beta_skugg",
+      "i18nKey": "routes.beta_skugg",
+      "fromLocationId": "beta",
+      "toLocationId": "skugg",
+      "travelMinutes": 6
+    },
+    {
+      "id": "skugg_corvus",
+      "i18nKey": "routes.skugg_corvus",
+      "fromLocationId": "skugg",
+      "toLocationId": "corvus",
+      "travelMinutes": 5
+    },
+    {
+      "id": "gamma_corvus",
+      "i18nKey": "routes.gamma_corvus",
+      "fromLocationId": "gamma",
+      "toLocationId": "corvus",
+      "travelMinutes": 4
+    }
+  ],
+  "options": [
+    {
+      "id": "helios_vega_safe",
+      "i18nKey": "routes.helios_vega_safe",
+      "fromLocationId": "helios",
+      "toLocationId": "vega",
+      "locationIds": ["helios", "alfa", "beta", "vega"],
+      "travelMinutes": 12,
+      "risk": "safe"
+    },
+    {
+      "id": "helios_vega_shortcut",
+      "i18nKey": "routes.helios_vega_shortcut",
+      "fromLocationId": "helios",
+      "toLocationId": "vega",
+      "locationIds": ["helios", "roda", "vega"],
+      "travelMinutes": 8,
+      "risk": "dangerous"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ship_prospector",
+    "i18nKey": "ships.ship_prospector",
+    "hull": 100,
+    "shield": 50,
+    "energy": 40,
+    "area": 30,
+    "slots": {
+      "weapon": 1,
+      "defense": 1,
+      "system": 1,
+      "tool": 2
+    },
+    "cargoM3": 100,
+    "speed": 1,
+    "priceCr": 5000,
+    "startingModuleIds": ["module_mining_laser_1", "module_pulse_laser"]
+  },
+  {
+    "id": "ship_corvette",
+    "i18nKey": "ships.ship_corvette",
+    "hull": 200,
+    "shield": 150,
+    "energy": 70,
+    "area": 50,
+    "slots": {
+      "weapon": 3,
+      "defense": 2,
+      "system": 1,
+      "tool": 1
+    },
+    "cargoM3": 40,
+    "speed": 1.3,
+    "priceCr": 25000,
+    "skillRequirement": {
+      "skillId": "corvette_pilot",
+      "level": 1
+    },
+    "startingModuleIds": []
+  },
+  {
+    "id": "ship_transport",
+    "i18nKey": "ships.ship_transport",
+    "hull": 150,
+    "shield": 80,
+    "energy": 50,
+    "area": 60,
+    "slots": {
+      "weapon": 0,
+      "defense": 2,
+      "system": 2,
+      "tool": 0
+    },
+    "cargoM3": 500,
+    "speed": 0.7,
+    "priceCr": 18000,
+    "skillRequirement": {
+      "skillId": "transport_pilot",
+      "level": 1
+    },
+    "startingModuleIds": []
+  }
+]

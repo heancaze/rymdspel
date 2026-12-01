@@ -1,0 +1,40 @@
+{
+  "rules": {
+    "maxActive": 5,
+    "generationIntervalMinutes": 30,
+    "estimatedValueRewardMultiplier": 1.25,
+    "negotiationBonusPerLevel": 0.05,
+    "canAwardComponentBonus": true
+  },
+  "templates": [
+    {
+      "id": "mission_delivery",
+      "i18nKey": "missions.mission_delivery",
+      "availableAt": ["station", "planet"],
+      "objective": {
+        "type": "deliver_items",
+        "targetItemKind": "component"
+      },
+      "destinationKinds": ["station", "planet"]
+    },
+    {
+      "id": "mission_mining",
+      "i18nKey": "missions.mission_mining",
+      "availableAt": ["station", "planet"],
+      "objective": {
+        "type": "mine_items",
+        "targetItemKind": "ore"
+      },
+      "destinationKinds": ["station", "planet"]
+    },
+    {
+      "id": "mission_hunt",
+      "i18nKey": "missions.mission_hunt",
+      "availableAt": ["station", "planet"],
+      "objective": {
+        "type": "hunt_pirates",
+        "targetLocationKind": "danger_zone"
+      }
+    }
+  ]
+}

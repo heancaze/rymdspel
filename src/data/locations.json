@@ -1,0 +1,96 @@
+[
+  {
+    "id": "helios",
+    "i18nKey": "locations.helios",
+    "kind": "station",
+    "contentItemIds": [],
+    "pirateIds": [],
+    "marketAccess": "all",
+    "missionBoard": true
+  },
+  {
+    "id": "vega",
+    "i18nKey": "locations.vega",
+    "kind": "station",
+    "contentItemIds": [],
+    "pirateIds": [],
+    "marketAccess": "all",
+    "missionBoard": true
+  },
+  {
+    "id": "aurelia",
+    "i18nKey": "locations.aurelia",
+    "kind": "planet",
+    "contentItemIds": [],
+    "pirateIds": [],
+    "marketAccess": "ores_and_components",
+    "missionBoard": true
+  },
+  {
+    "id": "brisa",
+    "i18nKey": "locations.brisa",
+    "kind": "planet",
+    "contentItemIds": [],
+    "pirateIds": [],
+    "marketAccess": "ores_and_components",
+    "missionBoard": true
+  },
+  {
+    "id": "corvus",
+    "i18nKey": "locations.corvus",
+    "kind": "planet",
+    "contentItemIds": [],
+    "pirateIds": [],
+    "marketAccess": "ores_and_components",
+    "missionBoard": true
+  },
+  {
+    "id": "alfa",
+    "i18nKey": "locations.alfa",
+    "kind": "belt",
+    "contentItemIds": ["ore_ferrite", "ore_silicate"],
+    "pirateIds": [],
+    "marketAccess": "none",
+    "missionBoard": false
+  },
+  {
+    "id": "beta",
+    "i18nKey": "locations.beta",
+    "kind": "belt",
+    "contentItemIds": ["ore_ferrite", "ore_silicate", "ore_cuprite"],
+    "pirateIds": [],
+    "marketAccess": "none",
+    "missionBoard": false
+  },
+  {
+    "id": "gamma",
+    "i18nKey": "locations.gamma",
+    "kind": "belt",
+    "contentItemIds": ["ore_silicate", "ore_cuprite"],
+    "pirateIds": [],
+    "marketAccess": "none",
+    "missionBoard": false
+  },
+  {
+    "id": "roda",
+    "i18nKey": "locations.roda",
+    "kind": "danger_zone",
+    "contentItemIds": ["ore_cuprite"],
+    "pirateIds": ["pirate_light", "pirate_medium"],
+    "pirateCountRange": { "minimum": 1, "maximum": 2 },
+    "ambushChance": 0.5,
+    "marketAccess": "none",
+    "missionBoard": false
+  },
+  {
+    "id": "skugg",
+    "i18nKey": "locations.skugg",
+    "kind": "danger_zone",
+    "contentItemIds": ["ore_zyrium", "ore_cuprite"],
+    "pirateIds": ["pirate_medium", "pirate_heavy"],
+    "pirateCountRange": { "minimum": 1, "maximum": 2 },
+    "ambushChance": 0.7,
+    "marketAccess": "none",
+    "missionBoard": false
+  }
+]
