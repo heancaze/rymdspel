@@ -13,6 +13,7 @@ Projekt: mobilt, tickbaserat rymdspel (EVE-inspirerat, ett solsystem) som körs 
 - TypeScript (strict), Vite, Preact, Vitest, vite-plugin-pwa. Canvas används **bara** för kartan.
 - Inga andra beroenden utan godkännande. Allt ska vara gratis. Inga externa tjänster, inga nätverksanrop vid körning.
 - Statisk build, publiceras på GitHub Pages/Cloudflare Pages.
+- Testas i Firefox. Använd inga funktioner som bara finns i Chrome.
 
 ## Arkitektur
 ```
