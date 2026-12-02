@@ -1,4 +1,4 @@
-export { applyAction } from "./actions";
+export { applyAction, startTravel } from "./actions";
 export type {
   ActionHandler,
   ActionHandlers,
@@ -18,6 +18,12 @@ export {
   GAME_STATE_VERSION,
   gameLocationIds
 } from "./state";
+export { getTravelRoutes, TravelError } from "./travel";
+export type {
+  RouteChoice,
+  TravelErrorCode,
+  TravelRoute
+} from "./travel";
 export type {
   GameJobs,
   GameState,

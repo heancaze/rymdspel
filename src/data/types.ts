@@ -112,6 +112,7 @@ export interface SkillRules {
 
 export interface Location extends LocalizedRecord {
   kind: LocationKind;
+  coordinates: { x: number; y: number };
   contentItemIds: string[];
   pirateIds: string[];
   pirateCountRange?: {

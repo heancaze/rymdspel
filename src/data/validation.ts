@@ -216,6 +216,13 @@ export const isLocation: Validator<Location> = (
   if (
     !isLocalizedRecord(value) ||
     !isLocationKind(value.kind) ||
+    !isRecord(value.coordinates) ||
+    !isNumber(value.coordinates.x) ||
+    !isNumber(value.coordinates.y) ||
+    value.coordinates.x < 0 ||
+    value.coordinates.x > 100 ||
+    value.coordinates.y < 0 ||
+    value.coordinates.y > 100 ||
     !isStringArray(value.contentItemIds) ||
     !isStringArray(value.pirateIds) ||
     !isString(value.marketAccess) ||

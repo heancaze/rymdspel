@@ -41,6 +41,20 @@ const hasSwedishText = (record: LocalizedRecord) => {
 };
 
 describe("game data references", () => {
+  it("provides map coordinates for every location", () => {
+    expect(
+      locations.every(
+        ({ coordinates }) =>
+          Number.isFinite(coordinates.x) &&
+          coordinates.x >= 0 &&
+          coordinates.x <= 100 &&
+          Number.isFinite(coordinates.y) &&
+          coordinates.y >= 0 &&
+          coordinates.y <= 100
+      )
+    ).toBe(true);
+  });
+
   it("resolves item, ship, module, skill, location, and route references", () => {
     const itemIds = byId(items);
     const shipIds = byId(ships);

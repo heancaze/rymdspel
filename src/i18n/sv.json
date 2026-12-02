@@ -2,6 +2,68 @@
   "app": {
     "title": "Rymdspel"
   },
+  "gameUI": {
+    "credits": "Cr",
+    "location": "Plats",
+    "activeOrder": "Aktiv order",
+    "noActiveOrder": "Ingen aktiv order",
+    "travellingTo": "Reser till",
+    "comingSoon": "Kommer snart",
+    "navigationLabel": "Huvudnavigation",
+    "navigation": {
+      "map": "Karta",
+      "ship": "Skepp",
+      "market": "Marknad",
+      "skills": "Färdig\u00adheter",
+      "missions": "Uppdrag"
+    },
+    "map": {
+      "label": "Karta över solsystemet",
+      "chooseDestination": "Välj en plats på kartan.",
+      "travelTo": "Res hit",
+      "selectRoute": "Välj rutt",
+      "fastest": "Snabbast",
+      "safest": "Säkrast",
+      "fastestAndSafest": "Snabbast och säkrast",
+      "confirmTravel": "Bekräfta resa",
+      "closePanel": "Stäng platsinfo",
+      "time": "Resetid",
+      "dangerZones": "Farliga zoner",
+      "noDangerZones": "Inga farliga zoner",
+      "ambushChance": "Bakhållschans",
+      "currentlyHere": "Skeppet är redan här.",
+      "shipInTransit": "Skeppet är redan på väg.",
+      "escort": "Eskort",
+      "escortUnavailable": "Eskort blir tillgänglig senare.",
+      "minutesShort": "min",
+      "percent": "%",
+      "locationLabels": {
+        "helios": "Helios",
+        "vega": "Vega",
+        "aurelia": "Aurelia",
+        "brisa": "Brisa",
+        "corvus": "Corvus",
+        "alfa": "Alfa",
+        "beta": "Beta",
+        "gamma": "Gamma",
+        "roda": "Röda",
+        "skugg": "Skugg"
+      }
+    },
+    "notices": {
+      "travelStarted": "Resan har startat.",
+      "travelArrived": "Skeppet har anlänt."
+    },
+    "travelErrors": {
+      "unknown_location": "Den valda platsen finns inte.",
+      "same_location": "Skeppet är redan på den platsen.",
+      "unreachable_location": "Det går inte att nå platsen via ruttnätet.",
+      "invalid_speed": "Skeppets fart är ogiltig.",
+      "ship_in_transit": "En resa kan inte startas medan skeppet är på väg.",
+      "invalid_travel_action": "Resan kunde inte startas.",
+      "invalid_travel_order": "Den sparade reseordern är ogiltig."
+    }
+  },
   "savePage": {
     "title": "Sparningstest",
     "description": "Prova att spara, exportera, importera eller nollställa spelet.",

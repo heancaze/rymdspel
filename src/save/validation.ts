@@ -2,6 +2,7 @@ import {
   items,
   locations,
   modules,
+  routes,
   ships as shipDefinitions,
   skills as skillDefinitions
 } from "../data";
@@ -57,6 +58,11 @@ const stationIds = new Set(
     .filter((location) => location.kind === "station")
     .map((location) => location.id)
 );
+const locationRoutePairs = new Set(
+  routes.map((route) =>
+    [route.fromLocationId, route.toLocationId].sort().join(":")
+  )
+);
 
 const isInventory = (value: unknown): value is Record<string, number> =>
   isRecord(value) &&
@@ -96,12 +102,77 @@ const isTimedOrder = (value: unknown): value is TimedOrder =>
   value.endAt >= value.startAt &&
   (value.payload === undefined || isJsonObject(value.payload));
 
+const isTravelOrder = (value: TimedOrder): boolean => {
+  const payload = value.payload;
+  const path = payload?.path;
+  const routeIds = payload?.routeIds;
+  const dangerZoneIds = payload?.dangerZoneIds;
+  if (
+    !payload ||
+    typeof payload.originId !== "string" ||
+    typeof payload.destinationId !== "string" ||
+    !isStringArray(path) ||
+    !path.every((locationId) => locationById.has(locationId)) ||
+    path.length < 2 ||
+    path[0] !== payload.originId ||
+    path.at(-1) !== payload.destinationId ||
+    !isStringArray(routeIds) ||
+    routeIds.length !== path.length - 1 ||
+    !isStringArray(dangerZoneIds) ||
+    !dangerZoneIds.every(
+      (locationId) =>
+        locationById.get(locationId)?.kind === "danger_zone"
+    ) ||
+    !isNumber(payload.ambushChance) ||
+    payload.ambushChance < 0 ||
+    payload.ambushChance > 1 ||
+    (payload.routeChoice !== "fastest" &&
+      payload.routeChoice !== "safest")
+  ) {
+    return false;
+  }
+
+  const expectedDangerZoneIds = path
+    .slice(1)
+    .filter(
+      (locationId) =>
+        locationById.get(locationId)?.kind === "danger_zone"
+    );
+  return (
+    dangerZoneIds.length === expectedDangerZoneIds.length &&
+    dangerZoneIds.every(
+      (locationId, index) => locationId === expectedDangerZoneIds[index]
+    ) &&
+    path.slice(1).every((locationId, index) => {
+      const previousLocationId = path[index];
+      return (
+        typeof previousLocationId === "string" &&
+        locationRoutePairs.has(
+          [previousLocationId, locationId].sort().join(":")
+        )
+      );
+    })
+  );
+};
+
 const jobSlots: readonly JobSlot[] = ["shipOrder", "skillJob", "buildJob"];
 
 const isJobs = (value: unknown): value is GameState["jobs"] =>
   isRecord(value) &&
   jobSlots.every(
-    (slot) => value[slot] === null || isTimedOrder(value[slot])
+    (slot) => {
+      const order = value[slot];
+      if (order === null) {
+        return true;
+      }
+      if (!isTimedOrder(order)) {
+        return false;
+      }
+      return (
+        order.type !== "travel" ||
+        (slot === "shipOrder" && isTravelOrder(order))
+      );
+    }
   );
 
 const isStationStock = (value: unknown): value is GameState["stationStock"] =>
@@ -176,7 +247,12 @@ export function isGameState(value: unknown): value is GameState {
   }
 
   const activeShip = value.ships.find((ship) => ship.id === value.activeShipId);
-  return activeShip?.locationId === value.location;
+  const travelOrder = value.jobs.shipOrder;
+  return (
+    activeShip?.locationId === value.location &&
+    (travelOrder?.type !== "travel" ||
+      travelOrder.payload?.originId === value.location)
+  );
 }
 
 export function validateGameState(value: unknown): GameState {

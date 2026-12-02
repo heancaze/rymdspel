@@ -1,4 +1,5 @@
 import type { GameState, JobSlot, TimedOrder } from "./state";
+import { completeTravelOrder } from "./travel";
 
 export type OrderCompletionHandler = (
   state: GameState,
@@ -11,6 +12,9 @@ export type OrderCompletionHandlers = Readonly<
 >;
 
 const jobSlots: readonly JobSlot[] = ["shipOrder", "skillJob", "buildJob"];
+const builtInHandlers: OrderCompletionHandlers = {
+  travel: completeTravelOrder
+};
 
 export function advance(
   state: GameState,
@@ -38,7 +42,7 @@ export function advance(
 
   let nextState: GameState = { ...state, now };
   for (const { slot, order } of dueOrders) {
-    const handler = handlers[order.type];
+    const handler = handlers[order.type] ?? builtInHandlers[order.type];
     if (handler) {
       nextState = handler(nextState, order, order.endAt);
     }

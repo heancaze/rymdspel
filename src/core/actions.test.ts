@@ -24,8 +24,8 @@ describe("applyAction", () => {
   it("rejects actions without an implemented handler", () => {
     const state = createInitialState(0);
 
-    expect(() => applyAction(state, { type: "startTravel" }, 100)).toThrow(
-      "Action handler is not implemented: startTravel"
+    expect(() => applyAction(state, { type: "dock" }, 100)).toThrow(
+      "Action handler is not implemented: dock"
     );
     expect(state.now).toBe(0);
   });
